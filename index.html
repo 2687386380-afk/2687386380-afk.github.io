@@ -82,8 +82,9 @@
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#projects">Projects</a>
         <a class="nav-link" href="#focus">Focus</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#tools">Tools</a>
         <a class="nav-link" href="#links">Links</a>
       </nav>
       <div class="header-tools">
@@ -148,11 +149,11 @@
       </header>
       <div class="bio" data-bio="en" data-lang-text="en">
         <p class="bio-lead">I&rsquo;m Zhuoyi Xie &mdash; Nick, for short. I study computer science at Nanjing University&rsquo;s Kuang Yaming Honors School, and I&rsquo;m drawn to the quiet layer beneath software: the mathematics that constrains it, and the systems that carry it.</p>
-        <p>Most of my work is deliberately small and local-first &mdash; tools that run on your own machine, stay readable end to end, and lean on zero heavy dependencies. Lately that has meant an offline C++ judge workbench, a dependency-free document retrieval studio, and Guanlan Pop Lab, an interactive site that helps students think with evidence rather than with AI anxiety.</p>
+        <p>Most of my work is deliberately small and local-first &mdash; tools that run on your own machine, stay readable end to end, and lean on zero heavy dependencies. Several of them are public now: an offline C++ judge workbench, a dependency-free document retrieval studio, and Guanlan Journal, an interactive site that helps students think with evidence rather than with AI anxiety.</p>
       </div>
       <div class="bio" data-bio="zh" data-lang-text="zh" lang="zh-CN" hidden>
         <p class="bio-lead">我是谢卓益（Zhuoyi Xie），叫我 Nick 就好。我在南京大学匡亚明学院学习计算机方向，着迷于软件底下那层安静的东西：约束它的数学，以及承载它的系统。</p>
-        <p>我的作品大多有意保持小巧与本地优先——运行在你自己的机器上，从头到尾可读，几乎不依赖任何重型库。最近在做的是：一个离线的 C++ 评测工作台、一个零依赖的本地文档检索工作室，以及观澜集（Guanlan Pop Lab）——一个帮助大学生用证据思考、而不是被 AI 焦虑裹挟的交互网站。</p>
+        <p>我的作品大多有意保持小巧与本地优先——运行在你自己的机器上，从头到尾可读，几乎不依赖任何重型库。其中几项已经公开上线：离线的 C++ 评测工作台、零依赖的本地文档检索工作室，以及观澜集——一个帮助大学生用证据思考、而不是被 AI 焦虑裹挟的交互网站。</p>
       </div>
     </section>
 
@@ -198,10 +199,10 @@
       <div class="project-grid">
         <article class="project-card project-featured" data-cat="web">
           <div class="project-top">
-            <h3>Guanlan Pop Lab</h3>
+            <h3>Guanlan Journal <span class="project-cn" lang="zh-CN">观澜集</span></h3>
             <span class="status status-live"><span class="dot" aria-hidden="true"></span>Live</span>
           </div>
-          <p class="project-desc">A pop-art interactive lab for university students navigating AI anxiety &mdash; building habits of evidence-based thinking through playful, self-paced exhibits.</p>
+          <p class="project-desc">Guanlan Pop Lab &mdash; a pop-art interactive lab for university students navigating AI anxiety, building habits of evidence-based thinking through playful, self-paced exhibits.</p>
           <p class="project-highlight"><span class="hl-key">Technical highlight</span>Ships as a static vanilla-JS build &mdash; no framework and no bundler between the source and the browser.</p>
           <div class="project-tags">
             <span class="chip">Vanilla JS</span>
@@ -209,10 +210,17 @@
             <span class="chip">Interactive</span>
           </div>
           <div class="project-foot">
-            <a class="project-link" href="https://guanlanji.cn" target="_blank" rel="noopener">
-              guanlanji.cn
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
+            <div class="project-links">
+              <a class="badge badge-live" href="https://guanlanji.cn" target="_blank" rel="noopener">
+                <span class="badge-dot" aria-hidden="true"></span>
+                <span class="badge-label">Live Online</span>
+                <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="badge badge-repo" href="https://github.com/2687386380-afk/guanlanji" target="_blank" rel="noopener">
+                <span class="badge-label">Open Source</span>
+                <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
             <span class="linkage">
               <svg class="linkage-wave" viewBox="0 0 48 12" fill="none" aria-hidden="true"><path pathLength="1" d="M1 6c4.2-5 8.4-5 12.6 0s8.4 5 12.6 0 8.4-5 12.6 0 6.3 4 8.2 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
               <span class="linkage-text"><span class="linkage-lead">Paired sites &middot; </span>zhuoyixie.com</span>
@@ -235,7 +243,12 @@
             <span class="chip">Windows</span>
           </div>
           <div class="project-foot">
-            <span class="project-note">Local Prototype &middot; Open-source soon</span>
+            <div class="project-links">
+              <a class="badge badge-repo" href="https://github.com/2687386380-afk/oj-local-judge" target="_blank" rel="noopener">
+                <span class="badge-label">Open Source</span>
+                <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
           </div>
         </article>
 
@@ -252,7 +265,12 @@
             <span class="chip">Local-First</span>
           </div>
           <div class="project-foot">
-            <span class="project-note">Local Prototype &middot; Open-source soon</span>
+            <div class="project-links">
+              <a class="badge badge-repo" href="https://github.com/2687386380-afk?tab=repositories" target="_blank" rel="noopener">
+                <span class="badge-label">Open Source</span>
+                <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
           </div>
         </article>
 
@@ -269,7 +287,12 @@
             <span class="chip">Static Output</span>
           </div>
           <div class="project-foot">
-            <span class="project-note">Local Prototype &middot; Open-source soon</span>
+            <div class="project-links">
+              <a class="badge badge-repo" href="https://github.com/2687386380-afk?tab=repositories" target="_blank" rel="noopener">
+                <span class="badge-label">Open Source</span>
+                <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
           </div>
         </article>
 
@@ -297,9 +320,124 @@
       <p id="filter-status" class="sr-only" role="status" aria-live="polite"></p>
     </section>
 
-    <section class="section wrap" id="now" aria-labelledby="now-title">
+    <section class="section wrap" id="tools" aria-labelledby="tools-title">
       <header class="section-head reveal">
         <span class="section-num" aria-hidden="true">04</span>
+        <h2 class="section-title" id="tools-title">Open-Source Tools</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+      </header>
+      <p class="tools-lede reveal"><span data-lang-text="en">Everything below is public today &mdash; one line each, with the live site and the source repository side by side.</span><span data-lang-text="zh" lang="zh-CN" hidden>下面每一项都已公开上线——每行一条，线上站点与源码仓库并排直达。</span></p>
+      <ul class="tool-list">
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">01</span>
+          <div class="tool-body">
+            <h3 class="tool-name">Guanlan Journal <span class="tool-cn" lang="zh-CN">观澜集</span></h3>
+            <p class="tool-desc"><span data-lang-text="en">An interactive lab for students building habits of evidence-based thinking.</span><span data-lang-text="zh" lang="zh-CN" hidden>帮助大学生用证据思考的交互式站点。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-live" href="https://guanlanji.cn" target="_blank" rel="noopener">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="badge-label">Live Online</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk/guanlanji" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">02</span>
+          <div class="tool-body">
+            <h3 class="tool-name">AI Pulse</h3>
+            <p class="tool-desc"><span data-lang-text="en">A live radar for AI news across official feeds, Hacker News, and arXiv.</span><span data-lang-text="zh" lang="zh-CN" hidden>AI 要闻与跨源共振雷达。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-live" href="https://2687386380-afk.github.io/ai-pulse/" target="_blank" rel="noopener">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="badge-label">Live Online</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk/ai-pulse" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">03</span>
+          <div class="tool-body">
+            <h3 class="tool-name">Intern &amp; NewGrad Radar</h3>
+            <p class="tool-desc"><span data-lang-text="en">A radar for campus recruiting and new-grad roles, kept in one place.</span><span data-lang-text="zh" lang="zh-CN" hidden>校招与应届岗位雷达。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-live" href="https://2687386380-afk.github.io/intern-radar/" target="_blank" rel="noopener">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="badge-label">Live Online</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk/intern-radar" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">04</span>
+          <div class="tool-body">
+            <h3 class="tool-name">Contest Radar</h3>
+            <p class="tool-desc"><span data-lang-text="en">A radar for CS contests, paired with a four-year roadmap.</span><span data-lang-text="zh" lang="zh-CN" hidden>CS 竞赛雷达与四年路线图。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-live" href="https://2687386380-afk.github.io/contest-radar/" target="_blank" rel="noopener">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span class="badge-label">Live Online</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk/contest-radar" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">05</span>
+          <div class="tool-body">
+            <h3 class="tool-name">OJ Local Judge</h3>
+            <p class="tool-desc"><span data-lang-text="en">A local C++ practice and machine-test workbench with process isolation.</span><span data-lang-text="zh" lang="zh-CN" hidden>本地 C++ 刷题与机试工作台。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk/oj-local-judge" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+
+        <li class="tool-row reveal">
+          <span class="tool-index" aria-hidden="true">06</span>
+          <div class="tool-body">
+            <h3 class="tool-name">Local Tooling Suite <span class="tool-sub">PhD Radar &middot; Local RAG &middot; Repo Inspector &middot; Pi Ollama Studio</span></h3>
+            <p class="tool-desc"><span data-lang-text="en">A family of small local-first tools that run offline on your own machine.</span><span data-lang-text="zh" lang="zh-CN" hidden>一组离线运行在本地机器上的小工具。</span></p>
+          </div>
+          <div class="tool-links">
+            <a class="badge badge-repo" href="https://github.com/2687386380-afk?tab=repositories" target="_blank" rel="noopener">
+              <span class="badge-label">Open Source</span>
+              <svg class="badge-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+      <p class="tools-note reveal"><span data-lang-text="en">Requirements and acceptance for these tools are led by Zhuoyi Xie; the builds themselves are a multi-agent collaboration &mdash; issues on GitHub or a plain email are equally welcome.</span><span data-lang-text="zh" lang="zh-CN" hidden>这组工具的需求定义与验收由 Zhuoyi Xie 主导，构建过程结合多 Agent 协作——欢迎在 GitHub 提 Issue 或直接邮件交流。</span></p>
+    </section>
+
+    <section class="section wrap" id="now" aria-labelledby="now-title">
+      <header class="section-head reveal">
+        <span class="section-num" aria-hidden="true">05</span>
         <h2 class="section-title" id="now-title">Now</h2>
         <span class="section-rule" aria-hidden="true"></span>
       </header>
@@ -311,11 +449,11 @@
         </div>
         <div class="now-row reveal">
           <span class="now-label">Build</span>
-          <p>A small family of local-first, zero-dependency tools that run offline and stay readable end to end.</p>
+          <p>A small family of local-first, zero-dependency tools &mdash; several of them public now, all of them readable end to end.</p>
         </div>
         <div class="now-row reveal">
           <span class="now-label">Polish</span>
-          <p>Guanlan Pop Lab &mdash; an interactive site for evidence-based thinking, minus the noise.</p>
+          <p>Guanlan Journal &mdash; an interactive site for evidence-based thinking, minus the noise.</p>
         </div>
         <div class="now-row reveal">
           <span class="now-label">Reading</span>
@@ -326,7 +464,7 @@
 
     <section class="section wrap" id="links" aria-labelledby="links-title">
       <header class="section-head reveal">
-        <span class="section-num" aria-hidden="true">05</span>
+        <span class="section-num" aria-hidden="true">06</span>
         <h2 class="section-title" id="links-title">Links</h2>
         <span class="section-rule" aria-hidden="true"></span>
       </header>
@@ -356,7 +494,7 @@
         <li class="link-item">
           <a class="link-row" href="https://guanlanji.cn" target="_blank" rel="noopener">
             <span class="link-name">Guanlan Journal</span>
-            <span class="link-desc">Guanlan Pop Lab, live at guanlanji.cn</span>
+            <span class="link-desc">观澜集 &middot; an interactive lab, live at guanlanji.cn</span>
             <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
           <button class="copy-btn" type="button" data-copy="https://guanlanji.cn" aria-label="Copy the Guanlan Pop Lab link">

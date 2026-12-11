@@ -1,10 +1,53 @@
+<div align="center">
+
 # zhuoyixie.com
 
-Zhuoyi Xie (Nick) 的个人主页 —— Editorial Minimalism 风格的学者 / 工程师主页。
+**Zhuoyi Xie（Nick）的个人学术主页 —— Editorial Minimalism，零构建、零依赖。**
+
+[在线访问](https://zhuoyixie.com) · [GitHub](https://github.com/2687386380-afk) · [ORCID](https://orcid.org/0009-0008-8410-5905) · [邮箱](mailto:2687386380@qq.com)
+
+![build](https://img.shields.io/badge/build-none-1F5B68?style=flat-square)
+![dependencies](https://img.shields.io/badge/dependencies-0-1F5B68?style=flat-square)
+![stack](https://img.shields.io/badge/stack-HTML%20%2B%20CSS%20%2B%20Vanilla%20JS-1C1C1C?style=flat-square)
+![contrast](https://img.shields.io/badge/contrast-WCAG%20AA-1F5B68?style=flat-square)
+![print](https://img.shields.io/badge/print-2%20pages-1F5B68?style=flat-square)
+
+</div>
+
+---
+
+## 这是什么
+
+一个可以直接丢到 GitHub Pages 的单页个人主页：**纯 HTML + CSS + Vanilla JS**，没有构建步骤、没有外部 CDN、没有第三方脚本与埋点。上传即生效。
 
 - **线上域名**：https://zhuoyixie.com （由 `CNAME` 指向）
-- **托管的 GitHub Pages 仓库**：`2687386380-afk/2687386380-afk.github.io`
-- **技术形态**：零构建、零外部 CDN 依赖，纯 HTML + CSS + Vanilla JS，直接上传即可生效
+- **托管仓库**：`2687386380-afk/2687386380-afk.github.io`
+- **设计取向**：Editorial Minimalism —— 温暖纸感底色、衬线标题、760px 阅读列宽、克制的青黛绿点缀
+
+## 页面结构
+
+| 区块 | 内容 |
+| --- | --- |
+| Hero | 头像、姓名（EN / 中文切换）、一句话定位、GitHub / ORCID / Guanlan Journal 快速外链 |
+| 01 About | 中英双语简介 |
+| 02 Focus | 三张方向卡片（CS & Math Foundations / Local-First AI & Dev Tools / Human–AI Collaboration） |
+| 03 Projects | 五张叙事型项目卡片，可按 All / Web / Dev Tools 筛选，每张恰好一句技术亮点 |
+| 04 Open-Source Tools | 已上线公开工具的一行式索引：名称 + 一句话 + `Live Online` / `Open Source` 徽章 |
+| 05 Now | 近况快照 |
+| 06 Links | 外链列表（每行可一键复制）+ 联系与反馈入口 |
+
+## 公开工具矩阵
+
+| 项目 | Live Online | Open Source |
+| --- | --- | --- |
+| Guanlan Journal · 观澜集 | https://guanlanji.cn | [guanlanji](https://github.com/2687386380-afk/guanlanji) |
+| AI Pulse | [ai-pulse](https://2687386380-afk.github.io/ai-pulse/) | [ai-pulse](https://github.com/2687386380-afk/ai-pulse) |
+| Intern & NewGrad Radar | [intern-radar](https://2687386380-afk.github.io/intern-radar/) | [intern-radar](https://github.com/2687386380-afk/intern-radar) |
+| Contest Radar | [contest-radar](https://2687386380-afk.github.io/contest-radar/) | [contest-radar](https://github.com/2687386380-afk/contest-radar) |
+| OJ Local Judge | — | [oj-local-judge](https://github.com/2687386380-afk/oj-local-judge) |
+| Local Tooling Suite（PhD Radar / Local RAG / Repo Inspector / Pi Ollama Studio） | — | [全部仓库](https://github.com/2687386380-afk?tab=repositories) |
+
+这组开源效率工具由 Zhuoyi Xie 主导需求定义与测试验收，并结合多 Agent 协作构建。
 
 ## 设计系统
 
@@ -13,48 +56,43 @@ Zhuoyi Xie (Nick) 的个人主页 —— Editorial Minimalism 风格的学者 / 
 | 背景（温暖纸感） | `#FAF9F6` |
 | 正文（深炭墨） | `#1C1C1C` |
 | 点缀（青黛绿） | `#1F5B68` |
-| 活力点缀（仅观澜卡片使用） | `#C0553A` |
+| 活力点缀（仅 Live 标记使用） | `#C0553A` |
 | 阅读列宽 | 760px |
 | 标题字体 | 系统衬线字体栈（Iowan Old Style / Palatino / Georgia + 宋体系中文回退） |
 | 正文字体 | 系统无衬线字体栈（含中文字体回退） |
 | 暗色主题 | 顶栏一键切换（Light / Dark），记忆到 `localStorage` |
 
-页面功能：
+## 交互与细节
 
-- 顶栏锚点导航（About / Projects / Focus / Links）+ 主题切换 + EN / 中文模式切换
-- 中文模式下姓名规范写作 **谢卓益（Zhuoyi Xie）**，英文模式保持 `Zhuoyi Xie` / `You can call me Nick.`
-- Hero 头像（`portrait.jpg`）、姓名与 GitHub / ORCID / Guanlan Journal 快速外链
-- Focus 三张卡片、Projects 五张卡片（可按 All / Web / Dev Tools 筛选），每张卡片带一句技术亮点
-- Projects 区块末尾附一句坦荡的构建说明（中英双语）：开源效率工具由 Zhuoyi Xie 主导需求定义与测试验收，结合多 Agent 协作构建
-- Guanlan Pop Lab 卡片带「双站联动」标记（波普半调网点 + 流动波纹 + `zhuoyixie.com ⇄ guanlanji.cn`）
-- Now 近况、Links 列表（每行可一键复制链接）、页脚
-- Links 区块末尾的联系与反馈入口：`mailto:2687386380@qq.com` 直达链接 + 轻量「Copy Email / 复制邮箱」按钮（中英双语），欢迎学术交流、项目探讨与工具反馈
-- 吸顶毛玻璃导航 + 阅读进度条 + 复制成功轻提示（提示文案随中英模式切换）
+- 吸顶毛玻璃导航 + 阅读进度条 + 滚动高亮当前区块；导航顺序与文档顺序一致（About → Focus → Projects → Tools → Links）
+- `Live Online`（实心点缀色）与 `Open Source`（描边中性）两枚徽章在卡片与工具索引中共用同一套组件，视觉上一眼可分
+- 中文模式下姓名规范写作 **谢卓益（Zhuoyi Xie）**，英文模式保持 `Zhuoyi Xie` / `You can call me Nick.`；中英内容 100% 配对
 - 键盘快捷键：`T` 主题、`L` 语言、`C` 复制本页链接
-- 滚动显现动画、滚动高亮导航、`prefers-reduced-motion` 适配
-- 学术级 SEO 元数据：canonical、Open Graph、Twitter Card、`Person` 结构化数据（JSON-LD，含 `email`）、`rel="me"` 身份链接
-- 内联 SVG Favicon（纯几何路径，浅色 / 深色标签栏各一枚，零外部请求）
-- PWA 清单 `manifest.json`（192 / 512 图标 + maskable 图标，均为本地 PNG）
-- `@media print` 打印样式：`Ctrl+P` 直接导出干净的双页 PDF 履历（隐藏导航交互按钮、展开外链地址、强制浅色纸面）
+- 复制成功轻提示（文案随中英模式切换）、滚动显现动画、`prefers-reduced-motion` 适配
+- 移动端（≤720px）触控区不低于 40px，375px 视口零横向溢出
+- `@media print`：`Ctrl+P` 导出干净的 **2 页** PDF —— 隐藏导航与交互按钮、强制浅色纸面、展开外链地址、工具索引压缩为每行一条
 
-数据与交互全部为本地静态行为，无任何第三方请求或埋点。
+## 学术级 SEO
+
+canonical、Open Graph、Twitter Card、`Person` 结构化数据（JSON-LD，含 `email`）、`rel="me"` 身份链接、内联 SVG Favicon（浅色 / 深色各一枚，零外部请求）、PWA 清单 `manifest.json`（192 / 512 / maskable 本地 PNG 图标）。
 
 ## 目录结构
 
 ```
 .
-├── index.html            # 单页主页
-├── CNAME                 # 自定义域名：zhuoyixie.com
-├── manifest.json         # PWA 清单（本地图标，无外部资源）
-├── portrait.jpg          # 头像（540 × 720）
+├── index.html                  # 单页主页
+├── CNAME                       # 自定义域名：zhuoyixie.com
+├── manifest.json               # PWA 清单（本地图标，无外部资源）
+├── portrait.jpg                # 头像（540 × 720）
 ├── assets/
-│   ├── style.css         # 设计系统、响应式与打印样式
-│   ├── main.js           # 主题 / 语言 / 筛选 / 滚动细节
-│   ├── icon-192.png      # 应用图标（192 × 192）
-│   ├── icon-512.png      # 应用图标（512 × 512）
-│   └── icon-maskable-512.png  # maskable 图标（安全区内收）
+│   ├── style.css               # 设计系统、响应式与打印样式
+│   ├── main.js                 # 主题 / 语言 / 筛选 / 滚动细节
+│   ├── icon-192.png            # 应用图标（192 × 192）
+│   ├── icon-512.png            # 应用图标（512 × 512）
+│   └── icon-maskable-512.png   # maskable 图标（安全区内收）
 ├── tests/
-│   └── test_homepage.py  # 自动化自检（仅标准库）
+│   ├── test_homepage.py        # 主页自检（仅标准库）
+│   └── test_tool_matrix.py     # 公开工具矩阵契约测试
 └── README.md
 ```
 
@@ -87,7 +125,9 @@ C:\msys64\ucrt64\bin\python.exe -m unittest discover -s tests -v
 - Favicon 必须是内联 SVG（纯路径、浅色 / 深色两枚、零外部请求）
 - `manifest.json` 字段完整性、图标为本地 PNG 且声明尺寸与实际像素一致
 - `@media print` 隐藏导航交互按钮、保留完整履历、强制浅色纸面并展开外链地址
-- 联系与反馈入口：`mailto:` 链接、邮箱复制按钮、JSON-LD `email` 字段、打印样式与移动端排版，以及新增文案的中英配对
+- 联系与反馈入口：`mailto:` 链接、邮箱复制按钮、JSON-LD `email` 字段、打印样式与移动端排版
+- 公开工具矩阵：六个条目、全部真实公网 URL、Live / Repo 徽章成对且互斥、外链一律 `target="_blank" rel="noopener"`
+- 工具索引的中英配对、诚实定位说明、移动端单列与 40px 触控高度、打印压缩契约（不破第 3 页）
 - 全站零 HTML 注入面（无 `innerHTML` / `insertAdjacentHTML` / `document.write` / `eval`）
 - 无外部 CDN 硬依赖（无外部脚本、样式、字体、图片；CSS 中无外链 `url()`）
 - 无敏感 / 虚构关键词，无硬编码 `C:\Users\...` 等本机路径
@@ -134,11 +174,12 @@ git push origin main
 
 ## 内容真实性约定
 
-站点仅展示可公开核实的信息：姓名与昵称（谢卓益 / Zhuoyi Xie / Nick）、南京大学匡亚明学院计算机方向本科生身份、ORCID、GitHub、观澜集链接与五个项目的公开简介。**不包含**任何未公开的科研项目细节、未验证成果，也不虚构任何经历、成果或荣誉。修改内容时请沿用同一标准。
+站点仅展示可公开核实的信息：姓名与昵称（谢卓益 / Zhuoyi Xie / Nick）、南京大学匡亚明学院计算机方向本科生身份、ORCID、GitHub，以及公开工具矩阵中列出的真实线上地址与仓库地址。**不包含**任何未公开的科研项目细节、未验证成果，也不虚构任何经历、成果或荣誉。修改内容时请沿用同一标准。
 
 ## 定制指南
 
 - 文案与结构：编辑 `index.html`（英文为主；中文内容放在 `data-lang-text="zh"` / `data-bio="zh"` 元素中）
 - 配色 / 字体 / 间距：编辑 `assets/style.css` 顶部 `:root` 与 `html[data-theme="dark"]` 中的设计变量
+- 新增公开工具：在 `#tools` 区块追加一行 `<li class="tool-row">`，并同步 `tests/test_tool_matrix.py` 中的 URL 表
 - 主题与语言记忆键：`localStorage` 中的 `zx-theme`、`zx-lang`
 - 修改后重新运行自检，再按上文同步部署

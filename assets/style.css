@@ -942,31 +942,84 @@ html[data-theme="dark"] .portrait::after {
   gap: 10px 16px;
 }
 
-.project-link {
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Live Online / Open Source — one badge component, used by cards and the tool index */
+.badge {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: var(--accent);
-  font-size: 13px;
-  font-weight: 500;
+  min-height: 30px;
+  padding: 5px 11px 5px 10px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  line-height: 1.4;
+  text-transform: uppercase;
   text-decoration: none;
-  transition: color 0.2s var(--ease);
+  white-space: nowrap;
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), background-color 0.2s var(--ease);
 }
 
-.project-link svg {
-  width: 11px;
-  height: 11px;
-  transition: transform 0.2s var(--ease);
+.badge svg {
+  width: 10px;
+  height: 10px;
+  opacity: 0.7;
+  transition: transform 0.2s var(--ease), opacity 0.2s var(--ease);
 }
 
-.project-link:hover {
-  color: var(--accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.badge:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-tint);
 }
 
-.project-link:hover svg {
+.badge:hover svg {
+  opacity: 1;
   transform: translate(1.5px, -1.5px);
+}
+
+.badge-live {
+  color: var(--accent);
+  border-color: var(--accent-border);
+  background: var(--accent-tint);
+}
+
+.badge-live:hover {
+  color: var(--bg);
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.badge-repo {
+  color: var(--ink-muted);
+  border-color: var(--hairline);
+  background: transparent;
+}
+
+.badge-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--pop);
+}
+
+.project-cn {
+  margin-left: 8px;
+  font-family: var(--sans);
+  font-size: 0.72em;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
 }
 
 .project-note {
@@ -978,6 +1031,92 @@ html[data-theme="dark"] .portrait::after {
 
 .projects-note {
   margin: 22px 0 0;
+  max-width: 68ch;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+/* ---------- Open-Source Tools (one-line index) ---------- */
+.tools-lede {
+  margin: 0 0 18px;
+  max-width: 62ch;
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+.tool-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--hairline);
+}
+
+.tool-row {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  gap: 6px 18px;
+  align-items: start;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.tool-index {
+  padding-top: 5px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.tool-name {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+}
+
+.tool-cn {
+  margin-left: 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+
+.tool-sub {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+
+.tool-desc {
+  margin: 5px 0 0;
+  max-width: 58ch;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ink-muted);
+}
+
+.tool-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.tools-note {
+  margin: 20px 0 0;
   max-width: 68ch;
   font-size: 13.5px;
   line-height: 1.7;
@@ -1461,8 +1600,35 @@ kbd {
     padding: 10px 16px;
   }
 
-  .project-link {
+  .project-links {
+    width: 100%;
+  }
+
+  .badge {
     min-height: 40px;
+    padding: 9px 14px;
+  }
+
+  .tool-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding-block: 14px;
+  }
+
+  .tool-index {
+    display: none;
+  }
+
+  .tool-links {
+    justify-content: flex-start;
+  }
+
+  .tools-lede {
+    margin-bottom: 14px;
+  }
+
+  .tools-note {
+    margin-top: 16px;
   }
 
   .linkage {
@@ -1649,6 +1815,11 @@ kbd {
   .link-arrow,
   .linkage-wave,
   .linkage-swap,
+  .badge-dot,
+  .badge-arrow,
+  .badge-label,
+  .tools-lede,
+  .tools-note,
   .footer-keys,
   .portrait::before,
   .portrait::after,
@@ -1696,7 +1867,7 @@ kbd {
   .hero {
     grid-template-columns: 88px minmax(0, 1fr);
     gap: 14px;
-    padding-block: 4px;
+    padding-block: 3px;
   }
 
   .portrait {
@@ -1744,12 +1915,12 @@ kbd {
   }
 
   .section {
-    padding-block: 6px;
+    padding-block: 4px;
     border-top: 1px solid var(--hairline);
   }
 
   .section-head {
-    margin-bottom: 6px;
+    margin-bottom: 4px;
     break-after: avoid;
   }
 
@@ -1758,7 +1929,7 @@ kbd {
   }
 
   .now-stamp {
-    margin-bottom: 10px;
+    margin-bottom: 6px;
     break-after: avoid;
   }
 
@@ -1803,13 +1974,13 @@ kbd {
   }
 
   .focus-card {
-    padding: 6px 9px;
+    padding: 5px 8px;
     gap: 3px;
   }
 
   .project-card,
   .project-featured {
-    padding: 7px 10px;
+    padding: 6px 9px;
     gap: 3px;
   }
 
@@ -1842,14 +2013,91 @@ kbd {
     font-size: 7.5pt;
   }
 
-  .project-link {
+  /* Stack chips are screen affordances; the highlight line already carries the stack. */
+  .project-tags {
+    display: none !important;
+  }
+
+  /* Card badges are redundant on paper: the tool index below prints every URL. */
+  .project-foot .badge {
+    display: none !important;
+  }
+
+  .tool-list {
+    border-top: 1px solid var(--hairline);
+  }
+
+  .tool-row {
+    display: block;
+    padding: 1px 0;
+    border-bottom: 1px solid var(--hairline-soft);
+    line-height: 1.25;
+    break-inside: avoid;
+  }
+
+  .tool-index {
+    display: inline;
+    padding: 0;
+    margin-right: 6px;
+    font-size: 7.5pt;
+  }
+
+  .tool-body {
+    display: inline;
+  }
+
+  .tool-name {
+    display: inline;
+    font-size: 9pt;
+  }
+
+  .tool-cn,
+  .tool-sub {
+    display: inline;
+    margin: 0 0 0 5px;
+    font-size: 7.5pt;
+  }
+
+  .tool-desc {
+    display: none;
+  }
+
+  .tool-links {
+    display: inline;
+  }
+
+  .tool-links::before {
+    content: " \2014 ";
+    color: var(--ink-faint);
+  }
+
+  .badge {
+    display: inline;
     min-height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+
+  .badge::after {
+    content: attr(href);
+    font-family: var(--mono);
+    font-size: 7pt;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-faint);
+  }
+
+  .tool-links .badge + .badge::before {
+    content: " \00b7 ";
+    font-size: 7pt;
+    color: var(--ink-faint);
   }
 
   .now-row {
     grid-template-columns: 88px minmax(0, 1fr);
     gap: 10px;
-    padding-block: 3px;
+    padding-block: 2px;
   }
 
   .link-item {
@@ -1859,7 +2107,7 @@ kbd {
 
   .link-row {
     display: block;
-    padding: 3px 0;
+    padding: 2px 0;
   }
 
   .link-name {
@@ -1882,14 +2130,14 @@ kbd {
   }
 
   .projects-note {
-    margin-top: 4px;
+    margin-top: 3px;
     font-size: 8.5pt;
     line-height: 1.35;
   }
 
   .contact {
-    margin-top: 4px;
-    padding-top: 4px;
+    margin-top: 3px;
+    padding-top: 3px;
     break-inside: avoid;
   }
 
@@ -1907,8 +2155,7 @@ kbd {
     color: var(--ink-faint);
   }
 
-  .pill::after,
-  .project-link::after {
+  .pill::after {
     content: " (" attr(href) ")";
     font-family: var(--mono);
     font-size: 7.5pt;
@@ -1916,8 +2163,8 @@ kbd {
   }
 
   .site-footer {
-    margin-top: 4px;
-    padding: 4px 0 0;
+    margin-top: 3px;
+    padding: 3px 0 0;
     border-top: 1px solid var(--hairline);
   }
 
