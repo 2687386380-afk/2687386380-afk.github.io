@@ -76,12 +76,24 @@
 
 canonical、Open Graph、Twitter Card、`Person` 结构化数据（JSON-LD，含 `email`）、`rel="me"` 身份链接、内联 SVG Favicon（浅色 / 深色各一枚，零外部请求）、PWA 清单 `manifest.json`（192 / 512 / maskable 本地 PNG 图标）。
 
+## 机器可读索引 `/llms.txt`
+
+根目录的 `llms.txt` 遵循 `llmstxt.org` 约定（`# H1` + `> blockquote` + `## H2` 链接列表），只写可公开核实的事实，供大模型与 Coding Agent 一次读懂本站：
+
+- **Identity**：主页、ORCID、GitHub、邮箱
+- **Live Sites**：6 个已上线公网站点
+- **Public Source Repositories**：10 个公开源码仓库
+- **Machine-Readable Data Entry Points**：`ai-pulse` / `intern-radar` / `contest-radar` / `phd-radar` 的静态 JSON 快照（零 API Key）与三个 `SKILL.md` Agent 入口
+
+`index.html` 的 `<head>` 里用 `<link rel="alternate" type="text/markdown" href="./llms.txt">` 声明该索引（相对路径，不引入任何外部请求）。内容真实性标准与全站一致：不写未公开信息，不虚构任何经历或成果。
+
 ## 目录结构
 
 ```
 .
 ├── index.html                  # 单页主页
 ├── CNAME                       # 自定义域名：zhuoyixie.com
+├── llms.txt                    # 机器可读索引（llmstxt.org 约定）
 ├── manifest.json               # PWA 清单（本地图标，无外部资源）
 ├── portrait.jpg                # 头像（540 × 720）
 ├── assets/
@@ -92,7 +104,8 @@ canonical、Open Graph、Twitter Card、`Person` 结构化数据（JSON-LD，含
 │   └── icon-maskable-512.png   # maskable 图标（安全区内收）
 ├── tests/
 │   ├── test_homepage.py        # 主页自检（仅标准库）
-│   └── test_tool_matrix.py     # 公开工具矩阵契约测试
+│   ├── test_tool_matrix.py     # 公开工具矩阵契约测试
+│   └── test_llms_txt.py        # llms.txt 结构、事实与可服务性测试
 └── README.md
 ```
 
@@ -131,6 +144,7 @@ C:\msys64\ucrt64\bin\python.exe -m unittest discover -s tests -v
 - 全站零 HTML 注入面（无 `innerHTML` / `insertAdjacentHTML` / `document.write` / `eval`）
 - 无外部 CDN 硬依赖（无外部脚本、样式、字体、图片；CSS 中无外链 `url()`）
 - 无敏感 / 虚构关键词，无硬编码 `C:\Users\...` 等本机路径
+- `llms.txt`：存在且为 UTF-8、单一 `# H1` + `> blockquote` + `## H2` 链接列表、6 个站点与 10 个仓库 URL 精确匹配、快照与 `SKILL.md` 入口齐全、无违禁 / 虚构词、`<link rel="alternate" type="text/markdown">` 声明存在、本地 HTTP 200 且 Content-Type 为 `text/plain` 或 `text/markdown`
 - 启动临时本地 HTTP Server，逐个请求核心资源（含 manifest 与图标）并断言 200 响应
 
 ## 一键覆盖同步到 GitHub Pages
@@ -146,7 +160,7 @@ cd D:\Projects\zhuoyixie-site
 git clone git@github.com:2687386380-afk/2687386380-afk.github.io.git .pages-sync
 
 # 2. 用本地成品覆盖站点文件（保留 .pages-sync/.git）
-cp -f index.html CNAME manifest.json portrait.jpg README.md .pages-sync/
+cp -f index.html CNAME manifest.json llms.txt portrait.jpg README.md .pages-sync/
 cp -Rf assets tests .pages-sync/
 
 # 3. 提交并推送
@@ -181,5 +195,6 @@ git push origin main
 - 文案与结构：编辑 `index.html`（英文为主；中文内容放在 `data-lang-text="zh"` / `data-bio="zh"` 元素中）
 - 配色 / 字体 / 间距：编辑 `assets/style.css` 顶部 `:root` 与 `html[data-theme="dark"]` 中的设计变量
 - 新增公开工具：在 `#tools` 区块追加一行 `<li class="tool-row">`，并同步 `tests/test_tool_matrix.py` 中的 URL 表
+- 新增站点 / 仓库 / 数据入口：同步 `llms.txt` 的对应 `## H2` 列表与 `tests/test_llms_txt.py` 中的 URL 表
 - 主题与语言记忆键：`localStorage` 中的 `zx-theme`、`zx-lang`
 - 修改后重新运行自检，再按上文同步部署

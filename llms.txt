@@ -1,0 +1,44 @@
+# Zhuoyi Xie (Nick) — zhuoyixie.com
+
+> Machine-readable fact sheet for the personal academic homepage of Zhuoyi Xie (谢卓益, Nick), an undergraduate in the Kuang Yaming Honors School at Nanjing University, computer science track, Class of 2030. It indexes six live public sites and ten public source repositories. Every statement here is publicly verifiable; nothing unpublished is claimed and no achievements are invented.
+
+Open-source positioning, stated plainly: for the tools indexed below, requirements definition and acceptance testing are led by Zhuoyi Xie, and the builds are a multi-agent collaboration. The JSON entry points are static files served over HTTPS and need no API key. The four radar sites are served by GitHub Pages under the zhuoyixie.com custom domain, so the `2687386380-afk.github.io/<name>/` paths redirect (HTTP 301) to the `zhuoyixie.com/<name>/` URLs listed here.
+
+## Identity
+
+- [Homepage](https://zhuoyixie.com/): single-page personal site in plain HTML, CSS and vanilla JavaScript — no build step, no external CDN, no trackers.
+- [ORCID](https://orcid.org/0009-0008-8410-5905): persistent scholarly identifier 0009-0008-8410-5905.
+- [GitHub](https://github.com/2687386380-afk): account @2687386380-afk, owner of the ten public repositories listed below.
+- [Email](mailto:2687386380@qq.com): 2687386380@qq.com, the contact address published on the homepage.
+
+## Live Sites
+
+- [zhuoyixie.com](https://zhuoyixie.com/): personal academic homepage; English and Chinese, light and dark themes, two-page print layout.
+- [Guanlan Journal · 观澜集](https://guanlanji.cn/): Guanlan Pop Lab, an interactive lab for evidence-based thinking; vanilla HTML5, CSS3 and ES6 with Canvas and SVG.
+- [AI Pulse](https://zhuoyixie.com/ai-pulse/): AI news radar that aggregates official company feeds, Hacker News and arXiv and ranks cross-source resonance.
+- [Intern & NewGrad Radar](https://zhuoyixie.com/intern-radar/): radar for campus recruiting and new-grad roles, with role discovery, an application board and skill-gap analysis.
+- [Contest Radar](https://zhuoyixie.com/contest-radar/): contest intelligence and planning site for computer science undergraduates, with a four-year roadmap.
+- [Grad & PhD Radar](https://zhuoyixie.com/phd-radar/): school, advisor and research-direction information for computer science undergraduates applying to overseas master's and doctoral programs.
+
+## Public Source Repositories
+
+- [2687386380-afk/2687386380-afk.github.io](https://github.com/2687386380-afk/2687386380-afk.github.io): source of zhuoyixie.com, including this file.
+- [2687386380-afk/guanlanji](https://github.com/2687386380-afk/guanlanji): source of guanlanji.cn.
+- [2687386380-afk/ai-pulse](https://github.com/2687386380-afk/ai-pulse): AI Pulse — Python standard-library backend with a static zero-CDN frontend.
+- [2687386380-afk/intern-radar](https://github.com/2687386380-afk/intern-radar): Intern & NewGrad Radar — crawler, local database and static public snapshot.
+- [2687386380-afk/contest-radar](https://github.com/2687386380-afk/contest-radar): Contest Radar — contest catalog, live schedule collector and roadmap planner.
+- [2687386380-afk/phd-radar](https://github.com/2687386380-afk/phd-radar): Grad & PhD Radar — school and advisor data sourced from OpenAlex and arXiv.
+- [2687386380-afk/oj-local-judge](https://github.com/2687386380-afk/oj-local-judge): offline C++ judging workbench with timed practice simulation and test-case diffing.
+- [2687386380-afk/local-rag-studio](https://github.com/2687386380-afk/local-rag-studio): zero-dependency local document retrieval workbench with BM25 and TF-IDF ranking.
+- [2687386380-afk/repo-inspector](https://github.com/2687386380-afk/repo-inspector): local repository inspection workbench that writes dependency graphs as static SVG.
+- [2687386380-afk/pi-ollama-studio](https://github.com/2687386380-afk/pi-ollama-studio): local agent debugging workbench for Pi Agent with Ollama, showing the tool-call timeline and inference metrics.
+
+## Machine-Readable Data Entry Points
+
+- [AI Pulse snapshot JSON](https://zhuoyixie.com/ai-pulse/data/snapshot.json): static file, no API key; top-level fields `schema`, `generated_at`, `items`, `sources`, `resonance`, `topics`, `briefing`.
+- [AI Pulse Agent Skill](https://github.com/2687386380-afk/ai-pulse/blob/main/skills/ai-pulse/SKILL.md): SKILL.md entry that tells a coding agent how to pull the snapshot above and write a daily briefing.
+- [Intern & NewGrad Radar snapshot JSON](https://zhuoyixie.com/intern-radar/data/snapshot.json): static file, no API key; top-level fields `generated_at`, `mode`, `total_jobs`, `meta`, `jobs`, `sources`, `skills`; public role listings only, no personal application records.
+- [Intern & NewGrad Radar Agent Skill](https://github.com/2687386380-afk/intern-radar/blob/main/skills/intern-radar/SKILL.md): SKILL.md entry that tells a coding agent how to filter the snapshot by region, direction, skills and freshness.
+- [Contest Radar snapshot JSON](https://zhuoyixie.com/contest-radar/data/snapshot.json): static file, no API key; top-level fields `version`, `generated_at`, `catalog`, `live`, `roadmap`, `meta`.
+- [Contest Radar Agent Skill](https://github.com/2687386380-afk/contest-radar/blob/main/skills/contest-radar/SKILL.md): SKILL.md entry that tells a coding agent how to read upcoming contests and the roadmap from the snapshot.
+- [Grad & PhD Radar snapshot JSON](https://zhuoyixie.com/phd-radar/data/snapshot.json): static file, no API key; top-level fields `snapshot`, `app`, `tracks`, `regions`, `degrees`, `schools`, `example_scholars`, `arxiv_feeds`.
